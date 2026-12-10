@@ -1,0 +1,1413 @@
+/*==================================================
+                SERVICES HERO
+==================================================*/
+
+
+.services-hero{
+    position: relative;
+    padding: 100px 0;
+    background: #fcf8f3;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.services-hero-wrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+}
+
+.services-hero-content{
+    flex: 1;
+}
+
+.services-hero-image{
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.services-hero-image img{
+    width: 100%;
+    height: 520px;
+    max-width: 600px;
+              /* Change to 0.4–0.8 as needed */
+    border-radius: 20px;
+    object-fit: cover;
+}
+.services-hero-image{
+    position: relative;
+}
+
+.services-hero-image img{
+    width:100%;
+    max-width:600px;
+    border-radius:20px;
+    display:block;
+}
+
+.services-hero-image::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(252,248,243,0.35);
+    border-radius:20px;
+}
+
+
+
+
+
+.section-tag{
+
+    display:flex;
+    align-items:center;
+    justify-content: center;
+    gap:8px;
+    margin: 0 auto 25px;
+    padding:10px 22px;
+    width:fit-content;
+    /* background:rgba(255,255,255,.08); */
+
+    border:1px solid rgba(255,255,255,.15);
+
+    backdrop-filter:blur(12px);
+
+    border-radius:50px;
+
+    color:var(--primary);
+
+    font-size:14px;
+    font-weight:600;
+
+    margin-bottom:22px;
+
+}
+
+.section-tag i{
+    
+
+    color:var(--secondary);
+
+}
+
+.services-hero-content h1{
+
+    font-family:"Playfair Display",serif;
+
+    font-size:4rem;
+
+    font-weight:700;
+
+    line-height:1.2;
+
+    margin-bottom:25px;
+
+}
+
+.services-hero-content p{
+
+    font-size:1.08rem;
+
+    color:black;
+
+    line-height:1.9;
+
+    margin-bottom:40px;
+
+    max-width:650px;
+
+}
+
+
+
+/*==================================================
+                HERO BUTTONS
+==================================================*/
+
+.hero-buttons{
+
+    display:flex;
+
+    gap:18px;
+
+    flex-wrap:wrap;
+
+}
+
+.hero-buttons a{
+
+    text-decoration:none;
+
+}
+
+/* .primary-btn{
+
+    padding:16px 38px;
+
+    background:var(--primary);
+
+    color:var(--white);
+
+    border-radius:50px;
+
+    font-weight:600;
+
+    transition:.45s;
+
+    display:inline-flex;
+    align-items:center;
+    gap:12px;
+
+    box-shadow:
+    0 12px 30px
+    rgba(0,0,0,.18);
+
+}
+
+.primary-btn:hover{
+
+    background:var(--secondary);
+
+    color:var(--dark);
+
+    transform:translateY(-6px);
+
+}
+
+.secondary-btn{
+
+    padding:16px 38px;
+
+    border:2px solid
+    rgba(255,255,255,.35);
+
+    color:var(--white);
+
+    border-radius:50px;
+
+    transition:.45s;
+
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+
+}
+
+.secondary-btn:hover{
+
+    background:var(--white);
+
+    color:var(--primary);
+
+} */
+
+
+
+/*==================================================
+                SERVICES SECTION
+==================================================*/
+
+.services-section{
+
+    padding:120px 0;
+
+    background:var(--cream);
+
+}
+
+.section-heading{
+
+    text-align:center;
+
+    margin-bottom:70px;
+
+}
+
+.section-heading span{
+
+    color:var(--secondary);
+
+    font-weight:600;
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+
+}
+
+.section-heading h2{
+
+    margin-top:15px;
+
+    font-size:3rem;
+
+    color:var(--primary);
+
+    font-family:"Playfair Display",serif;
+
+}
+
+.section-heading p{
+
+    max-width:700px;
+
+    margin:20px auto 0;
+
+    color:var(--gray);
+
+    line-height:1.9;
+
+}
+
+
+
+/*==================================================
+                SERVICES GRID
+==================================================*/
+
+.services-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(320px,1fr));
+
+    gap:35px;
+
+}
+
+
+
+/*==================================================
+                SERVICE CARD
+==================================================*/
+
+.service-card{
+
+    background:var(--white);
+
+    padding:40px 35px;
+
+    border-radius:22px;
+
+    box-shadow:var(--shadow);
+
+    transition:.45s ease;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.service-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+    top:0;
+
+    width:100%;
+    height:5px;
+
+    background:
+    linear-gradient(
+    90deg,
+    var(--primary),
+    var(--secondary));
+
+}
+
+.service-card:hover{
+
+    transform:
+    translateY(-14px);
+
+    box-shadow:
+    0 25px 50px
+    rgba(0,0,0,.16);
+
+}
+
+
+
+/*==================================================
+                SERVICE ICON
+==================================================*/
+
+.service-icon{
+
+    width:80px;
+    height:80px;
+
+    border-radius:50%;
+
+    background:
+    linear-gradient(
+    135deg,
+    var(--primary),
+    var(--secondary));
+
+    display:flex;
+
+    align-items:center;
+    justify-content:center;
+
+    margin-bottom:25px;
+
+    transition:.15s;
+
+}
+
+.service-card:hover
+.service-icon{
+
+    transform:
+    rotate(8deg)
+    scale(1.12);
+
+}
+
+.service-icon i{
+
+    color:#fff;
+
+    font-size:2rem;
+
+}
+
+
+
+/*==================================================
+                CARD CONTENT
+==================================================*/
+
+.service-card h3{
+
+    font-size:1.6rem;
+
+    color:var(--primary);
+
+    margin-bottom:18px;
+
+    font-family:"Playfair Display",serif;
+
+}
+
+.service-card p{
+
+    color:var(--gray);
+
+    line-height:1.8;
+
+    margin-bottom:25px;
+
+}
+
+.service-card ul{
+
+    list-style:none;
+
+    padding:0;
+
+    margin-bottom:30px;
+
+}
+
+.service-card ul li{
+
+    margin-bottom:14px;
+
+    color:var(--dark);
+
+}
+
+.service-card ul li i{
+
+    color:var(--secondary);
+
+    margin-right:10px;
+
+}
+
+
+
+/*==================================================
+                CARD BUTTON
+==================================================*/
+
+.service-card a{
+
+    text-decoration:none;
+
+    color:var(--primary);
+
+    font-weight:600;
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    transition:.4s;
+
+}
+
+.service-card:hover a{
+
+    color:var(--secondary);
+
+    gap:16px;
+
+}
+/*==================================================
+            WHY CHOOSE DRIVEEASE
+==================================================*/
+
+.why-services{
+
+    padding:120px 0;
+
+    background:var(--white);
+
+}
+
+.section-title{
+
+    margin-bottom:70px;
+
+}
+
+.section-title span{
+
+    color:var(--secondary);
+
+    text-transform:uppercase;
+
+    font-weight:600;
+
+    letter-spacing:2px;
+
+}
+
+.section-title h2{
+
+    font-family:"Playfair Display",serif;
+
+    font-size:3rem;
+
+    color:var(--primary);
+
+    margin:18px 0;
+
+}
+
+.section-title p{
+
+    max-width:700px;
+
+    margin:auto;
+
+    color:var(--gray);
+
+    line-height:1.8;
+
+}
+
+
+
+/*==================================================
+                WHY CARD
+==================================================*/
+
+.why-card{
+
+    background:var(--white);
+
+    padding:40px 30px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:var(--shadow);
+
+    transition:.15s;
+
+    height:100%;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.why-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    top:0;
+
+    width:100%;
+
+    height:4px;
+
+    background:
+
+    linear-gradient(
+
+    90deg,
+
+    var(--primary),
+
+    var(--secondary)
+
+    );
+
+}
+
+.why-card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:
+
+    0 25px 45px rgba(0,0,0,.14);
+
+}
+
+
+
+/*==================================================
+                WHY ICON
+==================================================*/
+
+.why-icon{
+
+    width:85px;
+
+    height:85px;
+
+    margin:auto;
+
+    margin-bottom:25px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:
+
+    linear-gradient(
+
+    135deg,
+
+    var(--primary),
+
+    var(--secondary)
+
+    );
+
+    transition:.15s;
+
+}
+.why-card:hover {
+    background-color: var(--secondary);
+}
+.why-card:hover .why-icon{
+
+    transform:
+
+    rotate(10deg)
+
+    scale(1.1);
+
+}
+
+.why-icon i{
+
+    color:#fff;
+
+    font-size:2rem;
+
+}
+
+
+
+/*==================================================
+                WHY CONTENT
+==================================================*/
+
+.why-card h4{
+
+    color:var(--primary);
+
+    margin-bottom:15px;
+
+    font-family:"Playfair Display",serif;
+
+}
+
+.why-card p{
+
+    color:var(--gray);
+
+    line-height:1.8;
+
+}
+
+
+
+/*==================================================
+            PROCESS SECTION
+==================================================*/
+
+.process-section{
+
+    padding:120px 0;
+
+    background:var(--cream);
+
+}
+
+.process-wrapper{
+
+    position:relative;
+
+    display:grid;
+
+    grid-template-columns:
+
+    repeat(4,1fr);
+
+    gap:35px;
+
+    margin-top:70px;
+
+}
+
+
+
+/*==================================================
+            CONNECTING LINE
+==================================================*/
+
+.process-line{
+
+    position:absolute;
+
+    left:12%;
+
+    right:12%;
+
+    top:60px;
+
+    height:4px;
+
+    background:
+
+    linear-gradient(
+
+    90deg,
+
+    var(--primary),
+
+    var(--secondary)
+
+    );
+
+    z-index:0;
+
+}
+
+
+
+/*==================================================
+                PROCESS CARD
+==================================================*/
+
+.process-card{
+
+    background:var(--white);
+
+    padding:35px 25px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:var(--shadow);
+
+    transition:.15s;
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+.process-card:hover{
+
+    transform:
+
+    translateY(-12px);
+
+}
+
+
+
+/*==================================================
+                PROCESS NUMBER
+==================================================*/
+
+.process-number{
+
+    width:55px;
+
+    height:55px;
+
+    margin:auto;
+
+    margin-bottom:18px;
+
+    border-radius:50%;
+
+    background:var(--secondary);
+
+    color:#fff;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-weight:700;
+
+    font-size:1.2rem;
+
+}
+
+
+
+/*==================================================
+                PROCESS ICON
+==================================================*/
+
+.process-icon{
+
+    width:90px;
+
+    height:90px;
+
+    margin:auto;
+
+    margin-bottom:22px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:
+
+    linear-gradient(
+
+    135deg,
+
+    var(--primary),
+
+    var(--secondary)
+
+    );
+
+    transition:.15s;
+
+}
+
+.process-card:hover .process-icon{
+
+    transform:
+
+    rotate(10deg)
+
+    scale(1.08);
+
+}
+
+.process-icon i{
+
+    color:#fff;
+
+    font-size:2rem;
+
+}
+
+
+
+/*==================================================
+                PROCESS CONTENT
+==================================================*/
+
+.process-card h4{
+
+    color:var(--primary);
+
+    margin-bottom:15px;
+
+    font-family:"Playfair Display",serif;
+
+}
+
+.process-card p{
+
+    color:var(--gray);
+
+    line-height:1.8;
+
+}
+
+
+
+/*==================================================
+            RESPONSIVE
+==================================================*/
+
+@media(max-width:991px){
+
+.process-wrapper{
+
+grid-template-columns:
+
+repeat(2,1fr);
+
+}
+
+.process-line{
+
+display:none;
+
+}
+
+}
+
+
+
+@media(max-width:576px){
+
+.process-wrapper{
+
+grid-template-columns:1fr;
+
+}
+
+.section-title h2{
+
+font-size:2.2rem;
+
+}
+
+}
+/*==================================================
+            PREMIUM EXPERIENCE
+==================================================*/
+
+.premium-service{
+
+    padding:120px 0;
+
+    background:var(--white);
+
+}
+
+.premium-image{
+
+    overflow:hidden;
+
+    border-radius:25px;
+    width:100%;
+
+    max-width:900px;
+
+    box-shadow:0 25px 60px rgba(0,0,0,.12);
+
+}
+
+.premium-image img{
+
+    width:100%;
+
+
+    height: 900px;
+
+    display:block;
+    
+
+    object-fit: cover;
+
+    transition:.4s ease;
+
+}
+
+.premium-image:hover img{
+
+    transform:scale(1.08);
+
+}
+
+.premium-text{
+
+    color:var(--gray);
+
+    line-height:1.9;
+
+    margin:25px 0 40px;
+
+}
+
+.premium-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:25px;
+
+}
+
+.premium-item{
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:20px;
+
+    padding:20px;
+
+    border-radius:18px;
+
+    background:var(--cream);
+
+    transition:.4s ease;
+
+}
+
+.premium-item:hover{
+
+    transform:translateX(10px);
+
+    box-shadow:0 12px 30px rgba(0,0,0,.08);
+
+}
+
+.premium-item i{
+
+    width:65px;
+
+    height:65px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:50%;
+
+    background:linear-gradient(
+        135deg,
+        var(--primary),
+        var(--secondary));
+
+    color:#fff;
+
+    font-size:1.5rem;
+
+    flex-shrink:0;
+
+}
+
+.premium-item h5{
+
+    color:var(--primary);
+
+    margin-bottom:8px;
+
+    font-family:"Playfair Display",serif;
+
+}
+
+.premium-item p{
+
+    color:var(--gray);
+
+    line-height:1.7;
+
+    margin:0;
+
+}
+
+
+/*==================================================
+            TESTIMONIALS
+==================================================*/
+
+.testimonialSwiper{
+    padding:20px 10px 60px;
+}
+
+.testimonial-card{
+
+    background:#fff;
+    border-radius:20px;
+    padding:30px;
+    height:300px;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+    transition:.4s ease;
+
+}
+
+.testimonial-card:hover{
+
+    transform:translateY(-10px);
+    box-shadow:0 20px 50px rgba(0,0,0,.15);
+
+}
+
+.stars{
+
+    color:#D6B98C;
+    font-size:18px;
+    letter-spacing:3px;
+    margin-bottom:15px;
+
+}
+
+.client{
+
+    display:flex;
+    align-items:center;
+    gap:15px;
+
+}
+
+.client img{
+
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    object-fit:cover;
+
+}
+
+.client h5{
+
+    margin:0;
+    font-size:18px;
+
+}
+
+.client span{
+
+    color:#777;
+    font-size:14px;
+
+}
+
+
+/*==================================================
+                CTA SECTION
+==================================================*/
+
+.services-cta{
+
+    position:relative;
+
+    padding:140px 0;
+
+    text-align:center;
+
+    background:
+
+    linear-gradient(rgba(0,0,0,.70),
+    rgba(0,0,0,.70)),
+
+    url("../assests/images/cta-bg.jpg")
+    center/cover no-repeat;
+
+    overflow:hidden;
+
+}
+
+.cta-overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:linear-gradient(
+    135deg,
+    rgba(90,70,53,.45),
+    rgba(0,0,0,.55));
+
+}
+
+.services-cta .container{
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+.services-cta-content span{
+
+    color:var(--secondary);
+
+    font-weight:600;
+
+    letter-spacing:2px;
+
+}
+
+.services-cta-content h2{
+
+    font-family:"Playfair Display",serif;
+
+    color:#fff;
+
+    font-size:3rem;
+
+    margin:25px 0;
+
+}
+
+.services-cta-content p{
+
+    color:#ddd;
+
+    max-width:650px;
+
+    margin:0 auto 40px;
+
+    line-height:1.9;
+
+}
+
+
+/*==================================================
+            RESPONSIVE
+==================================================*/
+
+@media(max-width:991px){
+
+.services-hero{
+
+min-height:85vh;
+
+}
+
+.services-hero-content{
+
+text-align:center;
+
+margin:auto;
+
+}
+
+.services-hero-content h1{
+
+font-size:3rem;
+
+}
+
+.hero-buttons{
+
+justify-content:center;
+
+}
+
+.premium-image{
+
+margin-bottom:50px;
+
+}
+
+}
+
+
+
+@media(max-width:768px){
+.services-section{
+    padding:10px 0 -10px;
+}
+
+.section-heading h2,
+
+.section-title h2,
+
+.services-cta-content h2{
+
+font-size:2.2rem;
+
+}
+
+.service-card{
+
+padding:30px;
+
+}
+
+.premium-item{
+
+flex-direction:column;
+
+text-align:center;
+
+align-items:center;
+
+}
+
+.client{
+
+flex-direction:column;
+
+text-align:center;
+
+}
+
+}
+
+
+
+@media(max-width:576px){
+
+.services-hero{
+
+padding:120px 0;
+
+}
+
+.services-hero-content h1{
+
+font-size:2.3rem;
+
+}
+
+.section-heading h2,
+
+.section-title h2{
+
+font-size:2rem;
+
+}
+
+.hero-buttons{
+
+flex-direction:column;
+
+}
+
+.primary-btn,
+
+.secondary-btn{
+
+width:100%;
+
+justify-content:center;
+
+}
+
+.services-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.services-cta{
+
+padding:90px 20px;
+
+}
+
+.services-cta-content h2{
+
+font-size:2rem;
+
+}
+
+}
+@media(max-width:768px){
+
+.services-hero-wrapper{
+    flex-direction:column;
+    text-align:center;
+}
+
+.services-hero-image{
+    justify-content:center;
+    margin-top:40px;
+}
+
+.services-hero-image img{
+    max-width:100%;
+}
+
+}
+
+
+/*==================================================
+            SMOOTH TRANSITIONS
+==================================================*/
+
+.service-card,
+.why-card,
+.process-card,
+.testimonial-card,
+.premium-item,
+.primary-btn,
+.secondary-btn{
+
+transition:all .4s ease;
+
+}
+
+
+/*==================================================
+            IMAGE EFFECTS
+==================================================*/
+
+img{
+
+max-width:100%;
+
+height:auto;
+
+display:block;
+
+}
+
+
+/*==================================================
+            END OF SERVICES CSS
+==================================================*/

@@ -1,0 +1,2201 @@
+/*==================================================
+        DRIVEEASE ABOUT PAGE CSS
+==================================================*/
+
+
+/*==================================================
+        ROOT VARIABLES
+==================================================*/
+
+:root{
+
+    --primary:#5A4635;
+    --secondary:#D6B98C;
+    --accent:#A66A3F;
+
+    --cream:#F7F3ED;
+    --white:#ffffff;
+    --dark:#1F1F1F;
+    --gray:#6E6E6E;
+
+    --shadow:0 15px 40px rgba(0,0,0,.12);
+
+    --transition:.4s ease;
+
+}
+
+
+
+/*==================================================
+                COMMON STYLES
+==================================================*/
+
+
+.about-hero,
+.our-story,
+.meet-driveease,
+.philosophy-section,
+.journey-section,
+.difference-section,
+.core-values,
+.fleet-showcase{
+
+    overflow:hidden;
+
+}
+
+
+
+.section-subtitle{
+
+    display:inline-block;
+
+    color:var(--accent);
+
+    font-size:25px;
+
+    letter-spacing:3px;
+
+    font-weight:600;
+
+    margin-bottom:15px;
+
+}
+
+
+
+.section-heading{
+
+    text-align:center;
+
+    max-width:800px;
+
+    margin:auto;
+
+}
+
+
+
+.section-heading span{
+
+    color:var(--accent);
+
+    letter-spacing:3px;
+
+    font-size:25px;
+
+    font-weight:600;
+
+}
+
+
+
+.section-heading h2{
+
+    font-size:45px;
+
+    font-family:"Playfair Display",serif;
+
+    color:var(--dark);
+
+    margin:15px 0;
+
+}
+
+
+
+.section-heading p{
+
+    color:var(--gray);
+
+    line-height:1.8;
+
+}
+
+
+
+
+/*==================================================
+                ABOUT HERO
+==================================================*/
+
+
+.about-hero{
+
+    min-height:100vh;
+
+    position:relative;
+
+    display:flex;
+
+    align-items:center;
+
+    /* background:
+
+    linear-gradient(
+        rgba(0,0,0,.65),
+        rgba(0,0,0,.65)
+    ),
+
+    url("../assets/images/about-bg.jpg"); */
+
+    background-size:cover;
+
+    background-position:center;
+
+    padding:120px 0 80px;
+
+}
+
+
+
+
+.hero-overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    /* background: */
+
+    /* linear-gradient(
+        90deg,
+        rgba(0,0,0,0.75),
+        rgba(0,0,0,.25)
+    ); */
+}
+
+
+
+
+.about-hero-wrapper{
+
+    position:relative;
+
+    z-index:2;
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    align-items:center;
+
+    gap:60px;
+
+}
+
+
+
+
+/* LEFT CONTENT */
+
+
+.hero-tag{
+
+    display:flex;
+
+    align-items:center;
+    justify-content: center;
+    gap:8px;
+    box-shadow:var(--shadow);
+    width: fit-content;
+    padding:10px 22px;
+    margin: 0 auto 25px;
+    border-radius:50px;
+
+    backdrop-filter:blur(10px);
+    font-size:14px;
+    font-weight:600;
+
+    color:var(--primary);
+    margin-bottom:25px;
+
+}
+
+
+
+.hero-tag i{
+
+    color:var(--secondary);
+
+}
+
+
+
+
+.about-hero-content h1{
+
+    color:black;
+
+    font-size:70px;
+
+    line-height:1.15;
+
+    font-family:"Playfair Display",serif;
+
+    margin-bottom:25px;
+
+}
+
+
+
+.about-hero-content h1 span{
+
+    color:var(--primary);
+
+}
+
+
+
+
+.about-hero-content p{
+
+    color:black;
+
+    max-width:580px;
+
+    line-height:1.8;
+
+    font-size:17px;
+
+    margin-bottom:35px;
+
+    text-align: justify;
+
+}
+
+
+
+
+/* BUTTONS */
+
+
+.hero-buttons{
+
+    display:flex;
+
+    gap:20px;
+
+    margin-bottom:50px;
+
+}
+
+
+
+.primary-btn,
+.secondary-btn{
+
+    padding:15px 35px;
+
+    border-radius:50px;
+
+    font-weight:600;
+
+    text-decoration:none;
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    transition:var(--transition);
+
+}
+
+
+
+/* .primary-btn{
+
+    background:var(--secondary);
+
+    color:var(--dark);
+
+} */
+
+
+
+/* .primary-btn:hover{
+
+    background:var(--primary);
+
+    transform:translateY(-5px);
+
+} */
+
+
+
+
+/* .secondary-btn{
+
+    border:1px solid white;
+
+    color:var(--dark);
+    background: var(--secondary);
+
+}
+
+
+
+.secondary-btn:hover{
+
+    background:white;
+
+    color:var(--dark);
+
+    transform:translateY(-5px);
+
+} */
+
+
+
+
+/* HERO STATISTICS */
+
+
+.hero-stats{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:30px;
+
+}
+
+
+
+.stat-item h3{
+
+    color:black;
+
+    font-size:32px;
+
+    margin-bottom:5px;
+
+}
+
+
+
+.stat-item span{
+
+    color:black;
+
+    font-size:14px;
+
+}
+
+
+
+.divider{
+
+    width:1px;
+
+    height:45px;
+
+    background:rgba(255,255,255,.4);
+
+}
+
+
+
+
+
+/* RIGHT IMAGE */
+
+
+.about-hero-image{
+
+    position:relative;
+
+}
+
+
+
+.about-hero-image img{
+
+    width:100%;
+
+    max-width:600px;
+
+    height:550px;
+
+    position:relative;
+
+    z-index:2;
+
+    /* animation:floatCar 4s infinite ease-in-out; */
+}
+.image-bg{
+
+    position:absolute;
+
+    width:450px;
+
+    height:450px;
+
+    background:var(--secondary);
+
+    border-radius:50%;
+
+    right:20px;
+
+    top:40px;
+
+    opacity:.25;
+
+}
+
+
+
+
+@keyframes floatCar{
+
+    0%,
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+
+    50%{
+
+        transform:translateY(-20px);
+
+    }
+
+}
+
+
+
+
+/* FLOATING BADGE */
+
+
+.floating-badge{
+
+    position:absolute;
+
+    bottom:40px;
+
+    left:20px;
+
+    background:white;
+
+    padding:18px 25px;
+
+    border-radius:15px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    box-shadow:var(--shadow);
+
+    z-index:3;
+
+}
+
+
+
+.floating-badge i{
+
+    font-size:35px;
+
+    color:var(--secondary);
+
+}
+
+
+
+.floating-badge h4{
+
+    margin:0;
+
+    color:var(--dark);
+
+}
+
+
+
+.floating-badge p{
+
+    margin:5px 0 0;
+
+    color:var(--gray);
+
+    font-size:13px;
+
+}
+
+
+
+
+
+/*==================================================
+                OUR STORY
+==================================================*/
+
+
+.our-story{
+
+    padding:100px 0;
+
+    background:var(--cream);
+
+}
+
+
+
+.story-wrapper{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    align-items:center;
+
+    gap:70px;
+
+}
+
+
+
+
+.story-image{
+
+    position:relative;
+
+}
+
+
+
+.story-image img{
+
+    width:100%;
+
+    height: 520px;
+
+    border-radius:25px;
+
+    box-shadow:var(--shadow);
+
+}
+
+
+
+
+.experience-tag{
+
+    position:absolute;
+
+    bottom:-30px;
+
+    right:30px;
+
+    background:var(--primary);
+
+    color:white;
+
+    padding:25px 35px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+}
+
+
+
+.experience-tag h2{
+
+    font-size:45px;
+
+    margin:0;
+
+    color:var(--secondary);
+
+}
+
+
+
+.experience-tag span{
+
+    font-size:14px;
+
+}
+
+
+
+
+
+.story-content h2{
+
+    font-family:"Playfair Display",serif;
+
+    font-size:45px;
+
+    color:var(--dark);
+
+    line-height:1.3;
+
+    margin-bottom:25px;
+
+}
+
+
+
+.story-content p{
+
+    color:var(--gray);
+
+    line-height:1.9;
+
+    margin-bottom:15px;
+    text-align: justify;
+}
+/*==================================================
+            MEET DRIVEEASE SECTION
+==================================================*/
+
+
+.meet-driveease{
+
+    position:relative;
+
+    padding:100px 0;
+
+    background:white;
+
+}
+
+
+
+.bg-text{
+
+    position:absolute;
+
+    top:30px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    font-size:180px;
+
+    font-weight:800;
+
+    color:rgba(90,70,53,.05);
+
+    letter-spacing:15px;
+
+    white-space:nowrap;
+
+}
+
+
+
+
+.meet-wrapper{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    align-items:center;
+
+    gap:70px;
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+
+
+.meet-content h2{
+
+    font-family:"Playfair Display",serif;
+
+    font-size:50px;
+
+    line-height:1.3;
+
+    color:var(--dark);
+
+    margin-bottom:25px;
+
+}
+
+
+
+.meet-content p{
+
+    color:var(--gray);
+
+    line-height:1.9;
+
+    margin-bottom:18px;
+
+    text-align: justify;
+
+}
+
+
+
+
+
+.meet-image img{
+
+    width:100%;
+
+    height: 500px;
+
+    border-radius:25px;
+
+    box-shadow:var(--shadow);
+
+    transition:.5s ease;
+
+}
+
+
+
+.meet-image img:hover{
+
+    transform:scale(1.03);
+
+}
+
+
+
+
+/*==================================================
+            PHILOSOPHY SECTION
+==================================================*/
+
+
+.philosophy-section{
+
+    padding:100px 0;
+
+    background:
+
+    linear-gradient(
+        rgba(0,0,0,.65),
+        rgba(0,0,0,.65)
+    ),
+
+    url("../assets/images/philosophy-bg.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+}
+
+
+
+
+.philosophy-box{
+
+    max-width:900px;
+
+    margin:auto;
+
+    text-align:center;
+
+    padding:70px 60px;
+
+    background:rgba(255,255,255,.1);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:25px;
+
+    color:white;
+
+}
+
+
+
+.philosophy-box i{
+
+    font-size:50px;
+
+    color:var(--secondary);
+
+    margin-bottom:25px;
+
+}
+
+
+
+.philosophy-box h2{
+
+    font-family:"Playfair Display",serif;
+
+    font-size:45px;
+
+    margin-bottom:10px;
+
+}
+
+
+
+.philosophy-box h3{
+
+    font-size:35px;
+
+    color:var(--secondary);
+
+    margin-bottom:25px;
+
+}
+
+
+
+.philosophy-box p{
+
+    color:#eee;
+
+    line-height:1.8;
+
+    font-size:17px;
+
+}
+
+
+
+.philosophy-box span{
+
+    display:block;
+
+    margin-top:25px;
+
+    font-weight:600;
+
+}
+
+
+
+
+
+/*==================================================
+            JOURNEY SECTION
+==================================================*/
+
+
+.journey-section{
+
+    padding:100px 0;
+
+    background:var(--cream);
+
+}
+
+
+
+.journey-road{
+
+    margin-top:80px;
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:30px;
+
+    position:relative;
+
+}
+
+
+
+
+.road-line{
+
+    position:absolute;
+
+    top:55px;
+
+    left:10%;
+
+    width:80%;
+
+    height:4px;
+
+    background:var(--secondary);
+
+    z-index:0;
+
+}
+
+
+
+.journey-point{
+
+    text-align:center;
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+
+
+
+.journey-circle{
+
+    width:80px;
+
+    height:80px;
+
+    margin:auto;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:50%;
+
+    background:var(--primary);
+
+    color:white;
+
+    font-size:28px;
+
+    border:8px solid var(--cream);
+
+    box-shadow:var(--shadow);
+
+}
+
+
+
+.journey-circle i{
+
+    color:var(--secondary);
+
+}
+
+
+
+
+.journey-point h3{
+
+    margin-top:25px;
+
+    font-size:28px;
+
+    color:var(--accent);
+
+}
+
+
+
+.journey-point h4{
+
+    font-size:20px;
+
+    color:var(--dark);
+
+    margin:10px 0;
+
+}
+
+
+
+.journey-point p{
+
+    color:var(--gray);
+
+    line-height:1.7;
+
+    font-size:15px;
+
+    text-align:center;
+
+
+
+}
+
+
+
+
+
+/*==================================================
+        DIFFERENCE SECTION
+==================================================*/
+
+
+.difference-section{
+
+    padding:100px 0;
+
+}
+
+
+
+.difference-block{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    align-items:center;
+
+    gap:80px;
+
+    margin:80px auto;
+
+}
+
+
+
+.difference-block.reverse{
+
+    direction:rtl;
+
+}
+
+
+
+.difference-block.reverse .difference-content{
+
+    direction:ltr;
+
+}
+.difference-image{
+
+    display:flex;
+
+    justify-content:center;
+
+    /* padding-left: 40px; */
+
+}
+
+
+
+.difference-image img{
+
+    width:90%;
+
+    max-width: 550px;
+
+    height:420px;
+
+    object-fit:cover;
+
+    border-radius:25px;
+
+    box-shadow:var(--shadow);
+
+    transition:.5s ease;
+
+}
+
+
+
+.difference-image img:hover{
+
+    transform:scale(1.03);
+
+}
+
+
+
+
+.difference-content span{
+
+    font-size:80px;
+
+    font-weight:800;
+
+    color:rgba(214,185,140,.35);
+
+}
+.difference-content{
+
+    max-width:500px;   /* Limits text width */
+    margin:auto;
+
+}
+
+
+.difference-content h3{
+
+    font-family:"Playfair Display",serif;
+
+    font-size:40px;
+
+    color:var(--dark);
+
+    margin:10px 0 20px;
+
+    max-width: 550px;
+
+}
+.difference-content p{
+
+    color:var(--gray);
+
+    line-height:1.9;
+
+    font-size:16px;
+
+    text-align: justify;
+
+}
+/*==================================================
+                CORE VALUES SECTION
+==================================================*/
+.values-wrapper{
+    position:relative;
+    width:100%;
+    max-width:1200px;
+    margin:20px auto;
+    padding:20px 0;
+}
+
+
+.valuesSwiper{
+    width:100%;
+    padding:60px 20px;
+    overflow:hidden;
+}
+.valuesSwiper .swiper-wrapper{
+    align-items:stretch;
+}
+
+.valuesSwiper .swiper-slide{
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    height: auto !important;
+}
+
+.value-item{
+    width:100%;
+    max-width: 260px;
+    min-height:300px;
+    background:#fff;
+    border-radius:20px;
+    padding:30px 25px;
+    text-align:center;
+    box-shadow:0 15px 30px rgba(0,0,0,.12);
+    display:flex;
+    flex-direction: column;
+    justify-content:flex-start;
+    align-items:center;
+}
+
+.value-icon{
+    width:70px;
+    height:70px;
+    margin-bottom: 20px;
+    border-radius:50%;
+    background:#563731;
+    color:#d9b36c;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:28px;
+}
+/* Heading */
+.value-item h4{
+    font-size:26px;
+    margin-bottom:15px;
+    color:#222;
+}
+
+/* Paragraph */
+.value-item p{
+    font-size:16px;
+    line-height:1.7;
+    color:#666;
+}
+.swiper-slide{
+    transition: all 0.4s ease;
+}
+
+.swiper-slide:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+
+
+/*==================================================
+            PREMIUM FLEET SHOWCASE
+==================================================*/
+
+
+.fleet-showcase{
+
+    padding:100px 0;
+
+    background:white;
+
+}
+
+
+
+.fleet-wrapper{
+
+    margin-top:70px;
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    align-items:center;
+
+    gap:70px;
+
+}
+
+
+
+
+.fleet-content h3{
+
+    font-family:"Playfair Display",serif;
+
+    font-size:45px;
+
+    line-height:1.3;
+
+    color:var(--dark);
+
+    margin-bottom:20px;
+
+}
+
+
+
+.fleet-content p{
+
+    color:var(--gray);
+
+    line-height:1.8;
+
+    margin-bottom:25px;
+
+}
+
+
+
+
+.fleet-list{
+
+    list-style:none;
+
+    padding:0;
+
+    margin-bottom:35px;
+
+}
+
+
+
+.fleet-list li{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    margin-bottom:15px;
+
+    font-size:16px;
+
+    color:var(--dark);
+
+}
+
+
+
+.fleet-list i{
+
+    color:var(--secondary);
+
+    font-size:20px;
+
+}
+
+
+
+
+
+/* FLEET IMAGE */
+
+
+.fleet-image{
+
+    position:relative;
+
+}
+
+
+
+.fleet-image img{
+
+    width:100%;
+
+    border-radius:30px;
+
+    box-shadow:var(--shadow);
+
+}
+
+
+
+
+
+/* FLOATING FLEET TAGS */
+
+
+.fleet-tag{
+
+    position:absolute;
+
+    background:white;
+
+    padding:12px 20px;
+
+    border-radius:50px;
+
+    box-shadow:var(--shadow);
+
+    font-weight:600;
+
+    color:var(--dark);
+
+    font-size:14px;
+
+    animation:fleetFloat 3s infinite ease-in-out;
+
+}
+
+
+
+.fleet-tag::before{
+
+    content:"";
+
+    width:10px;
+
+    height:10px;
+
+    background:var(--secondary);
+
+    border-radius:50%;
+
+    display:inline-block;
+
+    margin-right:10px;
+
+}
+
+
+
+.sedan{
+
+    top:15%;
+
+    left:-20px;
+
+}
+
+
+
+.suv{
+
+    top:35%;
+
+    right:-25px;
+
+}
+
+
+
+.bike{
+
+    bottom:25%;
+
+    left:-30px;
+
+}
+
+
+
+.adventure{
+
+    bottom:10%;
+
+    right:-20px;
+
+}
+
+
+
+
+
+@keyframes fleetFloat{
+
+    0%,
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+
+    50%{
+
+        transform:translateY(-12px);
+
+    }
+
+}
+/*==================================================
+            RESPONSIVE DESIGN
+==================================================*/
+
+
+/*==================================================
+            TABLET DEVICES
+==================================================*/
+
+@media(max-width:992px){
+
+
+
+/* HERO */
+
+.about-hero{
+
+    padding:100px 0 70px;
+
+}
+
+
+.about-hero-wrapper{
+
+    grid-template-columns:1fr;
+
+    text-align:center;
+
+}
+
+
+
+.about-hero-content h1{
+
+    font-size:55px;
+
+}
+
+
+
+.about-hero-content p{
+
+    margin:auto;
+
+}
+
+
+
+.hero-buttons{
+
+    justify-content:center;
+
+}
+
+
+
+.hero-stats{
+
+    justify-content:center;
+
+}
+
+
+
+.about-hero-image{
+
+    margin-top:40px;
+
+}
+
+
+
+.image-bg{
+
+    width:350px;
+
+    height:350px;
+
+    right:50%;
+
+    transform:translateX(50%);
+
+}
+
+
+
+/* STORY */
+
+
+.story-wrapper{
+
+    grid-template-columns:1fr;
+
+}
+
+
+
+.story-image{
+
+    max-width:650px;
+
+    margin:auto;
+
+}
+
+
+
+.story-content{
+
+    text-align:center;
+
+}
+
+
+
+
+
+/* MEET */
+
+
+.meet-wrapper{
+
+    grid-template-columns:1fr;
+
+}
+
+
+
+.meet-content{
+
+    text-align:center;
+
+}
+
+
+
+.bg-text{
+
+    font-size:120px;
+
+}
+
+
+
+
+/* JOURNEY */
+
+
+.journey-road{
+
+    grid-template-columns:1fr 1fr;
+
+}
+
+
+
+.road-line{
+
+    display:none;
+
+}
+
+
+
+
+/* DIFFERENCE */
+
+
+.difference-block,
+.difference-block.reverse{
+
+    grid-template-columns:1fr;
+
+    direction:ltr;
+
+}
+
+
+
+.difference-content{
+
+    text-align:center;
+
+}
+
+
+
+.difference-image img{
+
+    height:350px;
+
+}
+
+
+
+
+
+
+
+/* FLEET */
+
+
+.fleet-wrapper{
+
+    grid-template-columns:1fr;
+
+}
+
+
+
+.fleet-content{
+
+    text-align:center;
+
+}
+
+
+
+.fleet-list li{
+
+    justify-content:center;
+
+}
+
+
+
+.fleet-tag{
+
+    font-size:12px;
+
+}
+
+
+
+}
+
+/*==================================================
+            MOBILE DEVICES
+==================================================*/
+
+
+@media(max-width:600px){
+
+/* GENERAL */
+.section-heading h2{
+
+    font-size:32px;
+
+}
+.section-heading p{
+
+    font-size:14px;
+
+}
+/* HERO */
+.about-hero{
+
+    min-height:auto;
+
+    padding:90px 0 60px;
+
+}
+.about-hero-content h1{
+
+    font-size:40px;
+
+}
+.hero-tag{
+
+    font-size:13px;
+    
+
+}
+.about-hero-content p{
+
+    font-size:15px;
+
+}
+.hero-buttons{
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+.primary-btn,
+.secondary-btn{
+
+    width:220px;
+
+    justify-content:center;
+
+}
+.hero-stats{
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+.divider{
+
+    display:none;
+
+}
+.about-hero-image img{
+
+    width:100%;
+
+}
+.image-bg{
+
+    width:260px;
+
+    height:260px;
+
+}
+.floating-badge{
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    bottom:20px;
+
+    width:250px;
+
+}
+/* STORY */
+.our-story{
+
+    padding:70px 0;
+
+}
+.story-content h2{
+
+    font-size:34px;
+
+}
+.experience-tag{
+
+    right:10px;
+
+    bottom:-20px;
+
+    padding:20px;
+
+}
+.experience-tag h2{
+
+    font-size:35px;
+
+}
+/* MEET */
+.meet-driveease{
+
+    padding:70px 0;
+
+}
+.bg-text{
+
+    font-size:65px;
+
+}
+.meet-content h2{
+
+    font-size:35px;
+
+}
+/* PHILOSOPHY */
+.philosophy-section{
+
+    padding:70px 0;
+
+}
+.philosophy-box{
+
+    padding:40px 25px;
+
+}
+.philosophy-box h2{
+
+    font-size:32px;
+
+}
+.philosophy-box h3{
+
+    font-size:25px;
+
+}
+/* JOURNEY */
+.journey-section{
+
+    padding:70px 0;
+
+}
+.journey-road{
+
+    grid-template-columns:1fr;
+
+    gap:50px;
+
+}
+.journey-circle{
+
+    width:70px;
+
+    height:70px;
+
+}
+.journey-point h3{
+
+    font-size:25px;
+
+}
+/* DIFFERENCE */
+
+/*=========================================
+        DIFFERENCE SECTION - MOBILE
+=========================================*/
+
+@media (max-width:600px){
+
+    .difference-section{
+        padding:70px 0;
+    }
+
+    .difference-block{
+        grid-template-columns:1fr;   /* Stack image and text */
+        gap:30px;
+        margin-top:50px;
+        text-align:center;
+    }
+
+    /* Keep reverse blocks in normal order on mobile */
+    .difference-block.reverse{
+        direction:ltr;
+    }
+
+    .difference-image{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+}
+    .difference-image img{
+    width: 100%;
+    max-width: 350px;   /* or 320px */
+    height: auto;
+    margin: 0 auto;
+    display: block;
+}
+
+    .difference-content{
+        max-width:100%;
+        margin:0 auto;
+        padding:0 15px;
+    }
+
+    .difference-content span{
+        font-size:55px;
+    }
+
+    .difference-content h3{
+        font-size:30px;
+        line-height:1.3;
+    }
+
+    .difference-content p{
+        font-size:15px;
+        line-height:1.8;
+        text-align:center;
+    }
+
+}
+/* CORE VALUES */
+.core-values{
+
+    padding:70px 0;
+
+}
+.value-item{
+
+    position:static;
+
+    width:90%;
+
+    margin:auto;
+
+}
+
+/* FLEET */
+
+.fleet-showcase{
+
+    padding:70px 0;
+
+}
+.fleet-content h3{
+
+    font-size:35px;
+
+}
+.fleet-image{
+
+    margin-top:30px;
+
+}
+.fleet-tag{
+
+    position:static;
+
+    display:block;
+
+    width:max-content;
+
+    margin:10px auto;
+
+}
+}
+/*==================================================
+        REMOVE EXTRA WHITE SPACE
+==================================================*/
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    width:100%;
+    overflow-x:hidden;
+    scroll-behavior:smooth;
+}
+
+body{
+    width:100%;
+    min-height:100vh;
+    overflow-x:hidden;
+    display:flex;
+    flex-direction:column;
+    background:#fff;
+}
+
+/* Images */
+img{
+    max-width:100%;
+    display:block;
+}
+
+/* Sections */
+section{
+    margin:0;
+}
+
+/* Containers */
+.container,
+.container-fluid,
+.row{
+    margin-bottom:0 !important;
+}
+
+/* Remove bottom spacing from every section */
+.about-hero,
+.our-story,
+.meet-driveease,
+.philosophy-section,
+.journey-section,
+.difference-section,
+.core-values{
+    margin-bottom:0 !important;
+}
+
+/* Footer */
+.footer{
+    width:100%;
+    margin:0 !important;
+    padding:70px 0 25px;
+    overflow:hidden;
+}
+
+/* Footer row */
+.footer .row{
+    margin-bottom:0 !important;
+}
+
+/* Footer lists */
+.footer ul{
+    margin:0;
+    padding:0;
+}
+
+.footer ul li{
+    margin-bottom:12px;
+}
+
+.footer ul li:last-child{
+    margin-bottom:0;
+}
+
+/* Footer paragraph */
+.footer p{
+    margin-bottom:0;
+}
+
+/* Footer Bottom */
+.footer-bottom{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    border-top:1px solid rgba(255,255,255,.15);
+    margin-top:40px;
+    padding-top:20px;
+    padding-bottom:0 !important;
+    margin-bottom:0 !important;
+}
+
+.footer-bottom p{
+    margin:0 !important;
+}
+
+/* Remove margin from last element */
+body>*:last-child{
+    margin-bottom:0 !important;
+    padding-bottom:0 !important;
+}
+
+/* Remove any invisible gap */
+body::after{
+    content:"";
+    display:block;
+    height:0;
+    clear:both;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+.footer{
+    padding:60px 0 20px;
+}
+
+.footer-bottom{
+    text-align:center;
+    justify-content:center;
+    gap:10px;
+}
+
+.footer-bottom p{
+    width:100%;
+}
+
+}
+
+
+
+
+/*==========================
+      RESPONSIVE
+==========================*/
+
+@media(max-width:992px){
+
+.values-wrapper{
+    width:100%;
+    height:auto;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+}
+.value-item{
+    position:static;
+    transform:none;
+}
+
+.value-item{
+    width:280px;
+    min-height:auto;
+}
+
+}
+
+@media(max-width:576px){
+
+.values-wrapper{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+.value-item{
+    width:95%;
+}
+}
+@media(max-width:768px){
+    .hero-tag{
+        margin-top: 25px;
+        display: inline-block;
+    }
+}
+/* Remove white space between sections only on mobile */
+@media (max-width:768px){
+
+    section{
+        margin:0 !important;
+    }
+
+    .container{
+        padding-top:0 !important;
+        padding-bottom:0 !important;
+    }
+
+    .row{
+        margin-bottom:0 !important;
+    }
+
+    .about-hero,
+    .our-story,
+    .meet-driveease,
+    .philosophy-section,
+    .journey-section,
+    .difference-section,
+    .core-values,
+    .fleet-showcase{
+        margin-bottom:0 !important;
+    }
+
+}

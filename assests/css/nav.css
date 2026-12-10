@@ -1,0 +1,871 @@
+/*==================================================
+                GOOGLE FONTS
+==================================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap');
+
+/*==================================================
+                ROOT VARIABLES
+==================================================*/
+
+:root{
+
+--primary:#5A4635;
+--secondary:#D6B98C;
+--accent:#A67C52;
+
+--cream:#F8F5F0;
+--white:#ffffff;
+--dark:#1F1F1F;
+--gray:#6E6E6E;
+
+--shadow:0 12px 35px rgba(0,0,0,.10);
+--shadow-hover:0 18px 45px rgba(0,0,0,.18);
+
+--radius:18px;
+
+--transition:.4s ease;
+
+}
+
+/*==================================================
+                RESET
+==================================================*/
+
+*{
+
+margin:0;
+
+padding:0;
+
+box-sizing:border-box;
+
+scroll-behavior:smooth;
+
+}
+
+body{
+
+font-family:'Poppins',sans-serif;
+
+background:var(--cream);
+
+color:var(--dark);
+
+/* overflow-x:hidden; */
+
+}
+
+h1,h2,h3,h4,h5{
+
+font-family:'Playfair Display',serif;
+
+font-weight:700;
+
+}
+
+a{
+
+text-decoration:none;
+
+color:inherit;
+
+}
+
+ul{
+
+list-style:none;
+
+padding:0;
+
+margin:0;
+
+}
+
+img{
+
+width:100%;
+
+display:block;
+
+}
+
+/*==================================================
+            LOADER
+==================================================*/
+
+.loader-wrapper{
+
+position:fixed;
+
+inset:0;
+
+background:var(--cream);
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+z-index:99999;
+
+transition:.8s;
+
+}
+
+.loader-content{
+
+text-align:center;
+
+}
+
+.loader-logo{
+
+width:90px;
+
+height:90px;
+
+background:var(--primary);
+
+border-radius:50%;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+margin:auto;
+
+animation:loaderRotate 2s linear infinite;
+
+}
+
+.loader-logo i{
+
+font-size:38px;
+
+color:white;
+
+}
+
+.loader-content h2{
+
+margin-top:20px;
+
+color:var(--primary);
+
+}
+
+.loader-content span{
+
+color:var(--secondary);
+
+}
+
+.loader-line{
+
+width:180px;
+
+height:5px;
+
+background:#ddd;
+
+border-radius:50px;
+
+margin-top:20px;
+
+overflow:hidden;
+
+}
+
+.loader-line span{
+
+display:block;
+
+height:100%;
+
+background:var(--secondary);
+
+animation:loading 2s infinite;
+
+}
+
+/*==================================================
+            PROGRESS BAR
+==================================================*/
+
+.progress-bar-container{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:4px;
+
+background:transparent;
+
+z-index:9999;
+
+}
+
+.progress-bar{
+
+height:100%;
+
+width:0;
+
+background:linear-gradient(to right,var(--primary),var(--secondary));
+
+}
+
+/*==================================================
+            BACK TO TOP
+==================================================*/
+/* .container{
+    background: var(--primary);
+} */
+.top-btn{
+
+position:fixed;
+
+right:30px;
+
+bottom:30px;
+
+width:55px;
+
+height:55px;
+
+border:none;
+
+border-radius:50%;
+
+background:var(--primary);
+
+color:white;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+cursor:pointer;
+
+opacity:0;
+
+visibility:hidden;
+
+transition:.4s;
+
+box-shadow:var(--shadow);
+
+z-index:999;
+
+}
+
+.top-btn:hover{
+
+transform:translateY(-8px);
+
+background:var(--secondary);
+
+color:var(--dark);
+
+}
+
+/*==================================================
+                NAVBAR
+==================================================*/
+
+.navbar{
+position: fixed;
+top:0;
+left: 0;
+width: 100%;    
+
+padding:18px 0;
+
+background:rgba(90,70,53,.96);
+
+transition:.4s;
+z-index: 99999 !important;
+
+}
+
+.navbar.scrolled{
+
+background:rgba(90,70,53,.96);
+
+backdrop-filter:blur(12px);
+
+box-shadow:var(--shadow);
+
+padding:12px 0;
+
+}
+/* .navbar-toggler{
+    border:2px solid #d6B98C;
+    border-radius: 2px;
+    box-shadow:none;
+    outline:none;
+    padding:8px 12px;
+}
+.navbar-toggler:focus{
+    box-shadow: none;
+}
+.navbar-toggler-icon{
+    filter:brightness(0) invert(1);
+} */
+.fa-bars{
+    color: #ffffff;
+    font-size: 28px;
+   
+}
+
+.logo{
+
+display:flex;
+
+align-items:center;
+
+gap:12px;
+
+}
+
+.logo-icon{
+
+width:55px;
+
+height:55px;
+
+background:var(--primary);
+
+border-radius:50%;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+transition:.4s;
+
+}
+
+.logo:hover .logo-icon{
+
+transform:rotate(-12deg) scale(1.1);
+
+}
+
+.logo-icon i{
+
+color:white;
+
+font-size:22px;
+
+}
+
+.logo-text h2{
+
+font-size:30px;
+
+margin:0;
+
+color:white;
+
+}
+
+.logo-text span{
+
+color:var(--secondary);
+
+}
+
+.logo-text p{
+
+font-size:13px;
+
+margin:0;
+
+color:white;
+
+}
+
+.nav-link{
+
+font-weight:500;
+
+margin:0 12px;
+
+position:relative;
+
+transition:.3s;
+color:white;
+display: inline-block;
+
+}
+
+.nav-link::after{
+
+content:"";
+
+position:absolute;
+
+left:0;
+
+bottom:-5px;
+
+width:0;
+
+height:2px;
+
+background:var(--secondary);
+
+transition:.35s;
+
+}
+
+.nav-link:hover::after,
+
+.nav-link.active::after{
+
+width:100%;
+
+}
+
+.nav-link:hover{
+
+color:var(--secondary);
+
+}
+
+/*==================================================
+            BOOK BUTTON
+==================================================*/
+
+.book-btn,
+
+.primary-btn{
+
+display:inline-flex;
+
+align-items:center;
+
+gap:10px;
+
+padding:14px 30px;
+
+border-radius:50px;
+
+background:var(--primary);
+
+color:white;
+
+font-weight:600;
+
+transition:.4s;
+
+position:relative;
+
+overflow:hidden;
+
+}
+.book-btn{
+    background:#ddd;
+    color:var(--primary);
+}
+
+.book-btn:hover,
+
+.primary-btn:hover{
+
+background:var(--secondary);
+
+color:var(--dark);
+
+transform:translateY(-4px);
+
+box-shadow:var(--shadow-hover);
+
+}
+
+.secondary-btn{
+
+display:inline-flex;
+
+align-items:center;
+
+justify-content:center;
+
+padding:14px 30px;
+
+border:2px solid var(--primary);
+
+border-radius:50px;
+
+background-color:var(--primary);
+color: #ffffff;
+
+font-weight:600;
+
+transition:.4s;
+
+}
+
+.secondary-btn:hover{
+
+background:var(--secondary);
+
+color:dark;
+
+}
+
+/*==================================================
+            SECTION TITLE
+==================================================*/
+
+.section-title{
+
+max-width:700px;
+
+margin:0 auto 70px;
+
+}
+
+.section-title span{
+
+display:inline-block;
+
+padding:8px 22px;
+
+border-radius:40px;
+
+background:var(--primary);
+
+color:white;
+
+box-shadow:var(--shadow);
+
+font-weight:600;
+
+margin-bottom:18px;
+
+}
+
+.section-title h2{
+
+font-size:48px;
+
+margin-bottom:15px;
+
+}
+
+.section-title h2 span{
+
+background:none;
+
+box-shadow:none;
+
+padding:0;
+
+color:var(--secondary);
+
+}
+
+.section-title p{
+
+color:var(--gray);
+
+line-height:1.8;
+
+}
+
+/*==================================================
+            NEWSLETTER
+==================================================*/
+
+.newsletter{
+
+padding:80px 0;
+
+}
+
+.newsletter-box{
+
+background:linear-gradient(135deg,var(--primary),#403124);
+
+border-radius:25px;
+
+padding:60px;
+
+color:white;
+
+}
+
+.newsletter-form{
+
+display:flex;
+
+gap:15px;
+
+}
+
+.newsletter-form input{
+
+flex:1;
+
+border:none;
+
+padding:16px 20px;
+
+border-radius:50px;
+
+}
+
+.newsletter-form button{
+
+border:none;
+
+padding:16px 30px;
+
+border-radius:50px;
+
+background:var(--secondary);
+
+font-weight:600;
+
+transition:.4s;
+
+}
+
+.newsletter-form button:hover{
+
+transform:translateY(-4px);
+
+}
+
+/*==================================================
+                FOOTER
+==================================================*/
+
+.footer{
+
+background:var(--primary);
+
+color:#ddd;
+
+padding:50px 0 15px;
+
+}
+
+.footer-logo{
+
+font-size:34px;
+
+font-weight:700;
+
+color:white;
+
+}
+
+.footer-logo span{
+
+color:var(--secondary);
+
+}
+
+.footer h4{
+
+margin-bottom:15px;
+
+color:white;
+
+}
+
+.footer ul li{
+
+margin-bottom:8px;
+
+}
+
+.footer ul li a{
+
+transition:.35s;
+
+}
+
+.footer ul li a:hover{
+
+color:var(--secondary);
+
+padding-left:8px;
+
+}
+
+.footer-social{
+
+display:flex;
+
+gap:15px;
+
+margin-top:25px;
+
+}
+
+.footer-social a{
+
+width:45px;
+
+height:45px;
+
+border-radius:50%;
+
+background:#342A23;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+transition:.35s;
+
+}
+
+.footer-social a:hover{
+
+background:var(--secondary);
+
+color:var(--dark);
+
+transform:translateY(-5px);
+
+}
+
+.footer-bottom{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+margin-top:15px;
+
+font-size:15px;
+
+border-top:1px solid rgba(255,255,255,.08);
+
+padding-top:15px;
+
+}
+
+/*==================================================
+            ANIMATIONS
+==================================================*/
+
+@keyframes loaderRotate{
+
+100%{
+
+transform:rotate(360deg);
+
+}
+
+}
+
+@keyframes loading{
+
+0%{
+
+width:0;
+
+}
+
+100%{
+
+width:100%;
+
+}
+
+}
+/* ===============================
+   Mobile Footer Responsive
+================================== */
+@media (max-width:992px){
+
+.navbar-nav{
+    width:100%;
+    align-items:center !important;
+    text-align:center;
+    margin-top:25px;
+}
+
+.navbar-nav .nav-item{
+    display: flex;
+    justify-content: center;
+    width:auto;
+    margin:8px 0;
+}
+
+.navbar-nav .nav-link{
+    display:inline-block;
+    width:auto;
+    text-align:center;
+}
+}
+.book-btn{
+    display:inline-block;
+    margin-top:15px;
+}
+
+.navbar-nav .nav-item:last-child{
+    display:flex;
+    justify-content:center;
+}
+@media (max-width: 768px){
+
+    .footer{
+        text-align: center;
+    }
+
+    .footer .footer-logo,
+    .footer p,
+    .footer h4,
+    .footer ul,
+    .footer li{
+        text-align: center;
+    }
+
+    .footer ul{
+        padding-left: 0;
+        list-style: none;
+    }
+
+    .footer-social{
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        margin-top: 20px;
+    }
+
+    .footer-bottom{
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .footer .row > div{
+        margin-bottom: 25px;
+    }
+
+}
